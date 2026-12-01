@@ -478,6 +478,9 @@ header button:last-child a {
   gap: 16px;
   align-items: center;
 }
+#recipe #desc img {
+  height: 40px;
+}
 #recipe #desc h3 {
   font-family: SSB;
   font-size: 14px;
@@ -668,6 +671,7 @@ header button:last-child a {
 }
 #recipe form > div img {
   height: fit-content;
+  height: 40px;
 }
 #recipe form > div h3 {
   font-family: SSB;
@@ -802,6 +806,147 @@ header button:last-child a {
   font-family: SSB;
   font-size: 14px;
   color: rgba(82, 107, 79, 1);
+}
+
+/* 
+                              register.html 
+*/
+
+#reg {
+  padding: 48px 80px 64px;
+  display: flex;
+  gap: 96px;
+}
+#reg #img {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+#reg #img h2 {
+  font-family: Lora;
+  font-size: 40px;
+  font-weight: 400;
+  color: rgba(37, 40, 32, 1);
+  width: 400px;
+}
+#reg #img p {
+  font-family: SR;
+  color: rgba(110, 114, 104, 1);
+}
+#reg #welcome {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 480px;
+}
+#reg #welcome #good {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#reg #welcome #good p:nth-child(1) {
+  color: rgba(82, 107, 79, 1);
+  font-family: SB;
+  font-size: 12px;
+}
+#reg #welcome #good h2 {
+  font-family: Lora;
+  font-size: 40px;
+  color: rgba(37, 40, 32, 1);
+  font-weight: 400;
+}
+#reg #welcome #good p:last-child {
+  font-family: SR;
+  font-size: 16px;
+  color: rgba(110, 114, 104, 1);
+}
+#reg #welcome #mail,
+#reg #welcome #pass,
+#reg #welcome #fName,
+#reg #welcome #passAgain {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#reg #welcome #mail label,
+#reg #welcome #pass label,
+#reg #welcome #fName label,
+#reg #welcome #passAgain label {
+  font-family: SM;
+  font-size: 14px;
+  color: rgba(37, 40, 32, 1);
+}
+#reg #welcome #mail input,
+#reg #welcome #pass input,
+#reg #welcome #fName input,
+#reg #welcome #passAgain input {
+  padding: 15px 16px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+}
+#reg #welcome #mail input::placeholder,
+#reg #welcome #pass input::placeholder,
+#reg #welcome #fName input::placeholder,
+#reg #welcome #passAgain input::placeholder {
+  font-family: SR;
+  font-size: 15px;
+}
+#reg #welcome #pass p {
+  font-family: SR;
+  font-size: 12px;
+  color: rgba(110, 114, 104, 1);
+}
+#reg #welcome #chk {
+  align-items: center;
+}
+#reg #welcome #chk label {
+  font-family: SR;
+  font-size: 13px;
+  color: rgba(110, 114, 104, 1);
+}
+#reg #welcome #chk a {
+  font-family: SSB;
+  font-size: 13px;
+  color: rgba(82, 107, 79, 1);
+}
+#reg #welcome #chk input {
+  width: 18px;
+  height: 18px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 4px;
+}
+#reg #welcome button {
+  padding: 14px;
+  background-color: rgba(82, 107, 79, 1);
+  color: #fff;
+  font-family: SSB;
+  font-size: 15px;
+  border-radius: 10px;
+}
+#reg #welcome #newTo {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+#reg #welcome #newTo p {
+  font-family: SR;
+  font-size: 14px;
+  color: rgba(110, 114, 104, 1);
+}
+#reg #welcome #newTo a {
+  font-family: SSB;
+  font-size: 14px;
+  color: rgba(82, 107, 79, 1);
+}
+
+/* 
+                              profile.html
+*/
+
+#profile {
+  padding: 48px 80px;
+  
 }
 
 /* 
