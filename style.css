@@ -29,6 +29,9 @@
   align-items: center;
   justify-content: space-between;
 }
+main {
+  background-color: rgba(250, 249, 246, 1);
+}
 
 /* 
                               H e a d e r
@@ -946,7 +949,299 @@ header button:last-child a {
 
 #profile {
   padding: 48px 80px;
-  
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+#profile #pp {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+#profile #pp > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#profile #pp > div h3 {
+  font-family: SB;
+  font-size: 12px;
+  color: rgba(82, 107, 79, 1);
+}
+#profile #pp > div h2 {
+  font-family: Lora;
+  font-size: 44px;
+  font-weight: 400;
+  color: rgba(37, 40, 32, 1);
+}
+#profile #pp > div h4 {
+  font-family: SR;
+  font-size: 14px;
+  color: rgba(110, 114, 104, 1);
+  font-weight: 400;
+}
+#profile #pp > div > p {
+  font-family: SR;
+  color: rgba(110, 114, 104, 1);
+  width: 810px;
+}
+#profile #pp > div div {
+  display: flex;
+  gap: 24px;
+}
+#profile #pp > div div p {
+  font-family: SSB;
+  font-size: 14px;
+  color: rgba(82, 107, 79, 1);
+}
+#profile #pp button {
+  color: rgba(82, 107, 79, 1);
+  font-family: SSB;
+  font-size: 15px;
+  background-color: #fff;
+  border: 1px solid rgba(220, 223, 213, 1);
+  padding: 14px 24px;
+  border-radius: 10px;
+}
+#profile #saved {
+  display: flex;
+  gap: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(220, 223, 213, 1);
+}
+#profile #saved a {
+  font-family: SM;
+  font-size: 18px;
+  color: rgba(110, 114, 104, 1);
+}
+#profile #saved #my {
+  font-family: SB;
+  color: rgba(82, 107, 79, 1);
+}
+#profile #myKtchn h2 {
+  font-family: Lora;
+  font-size: 32px;
+  font-weight: 400;
+  color: rgba(37, 40, 32, 1);
+}
+#profile #myKtchn button {
+  font-family: SSB;
+  font-size: 15px;
+  color: #fff;
+  padding: 14px 24px;
+  background-color: rgba(82, 107, 79, 1);
+  border-radius: 10px;
+}
+#profile #fresh > div {
+  display: flex;
+  justify-content: space-between;
+}
+#profile #fresh h2 {
+  font-family: Lora;
+  font-size: 32px;
+  color: rgba(37, 40, 32, 1);
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+#profile #fresh #forLater {
+  margin-bottom: 24px;
+}
+#profile #fresh #forLater {
+  font-size: 15px;
+  font-family: SR;
+  color: rgba(110, 114, 104, 1);
+}
+#profile #fresh > div {
+  gap: 24px;
+}
+#profile .cards {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px 0 rgba(38, 46, 31, 0.045);
+}
+#profile .cards > img {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  margin-bottom: 20px;
+}
+#profile .cards > div {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 20px 12px;
+}
+#profile .cards > div:last-child {
+  margin-bottom: 20px;
+}
+#profile .cards > div:last-child div {
+  display: flex;
+  gap: 8px;
+}
+#profile .cards > h3,
+#profile .cards > p {
+  margin: 0 20px 12px;
+}
+#profile .cards p:nth-child(1) {
+  font-size: 12px;
+  font-family: SB;
+  color: rgba(82, 107, 79, 1);
+  align-self: center;
+}
+#profile .cards h3 {
+  font-family: SSB;
+  font-size: 22px;
+  color: rgba(37, 40, 32, 1);
+}
+#profile .cards p:nth-child(2),
+#profile .cards p:nth-child(3),
+#profile .cards p:nth-child(4) {
+  font-family: SR;
+  font-size: 13px;
+  color: rgba(110, 114, 104, 1);
+  align-self: center;
+}
+#profile .brokens {
+  width: 24px;
+  height: 24px;
+}
+
+/* 
+                            addR.html
+*/
+
+#addR {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 48px 240px;
+}
+#addR > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#addR > div:first-child h3 {
+  font-family: SB;
+  font-size: 12px;
+  color: rgba(82, 107, 79, 1);
+}
+#addR > div:first-child h2 {
+  font-family: Lora;
+  font-size: 44px;
+  font-weight: 400;
+  color: rgba(37, 40, 32, 1);
+}
+#addR > div:first-child h4 {
+  font-family: SR;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(110, 114, 104, 1);
+}
+#addR #basics {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+#addR #basics h2 {
+  font-family: Lora;
+  font-weight: 400;
+  font-size: 30px;
+  color: rgba(37, 40, 32, 1);
+}
+#addR #basics #title,
+#addR #basics #desc {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#addR #basics #title label,
+#addR #basics #desc label {
+  font-family: SM;
+  font-size: 14px;
+  color: rgba(37, 40, 32, 1);
+}
+#addR #basics #title input {
+  padding: 15px 16px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+}
+#addR #basics #title input::placeholder {
+  font-family: SR;
+  font-size: 15px;
+  color: rgba(110, 114, 104, 1);
+}
+#addR #basics #desc textarea {
+  resize: none;
+  height: 120px;
+  padding: 15px 16px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+}
+#addR #basics #desc textarea::placeholder {
+  font-family: SR;
+  color: rgba(110, 114, 104, 1);
+  font-size: 15px;
+}
+
+#addR #basics #img {
+  width: 100%;
+  padding: 32px 24px;
+  background-color: #fff;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+}
+#addR #basics #img label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+#addR #basics #img label img {
+  width: 24px;
+  height: 24px;
+}
+#rImg {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+#addR #basics #img label h2 {
+  font-family: SSB;
+  font-size: 20px;
+  color: rgba(37, 40, 32, 1);
+}
+#addR #basics #img label h4 {
+  font-family: SR;
+  font-size: 14px;
+  color: rgba(110, 114, 104, 1);
+  align-self: flex-start;
+  font-weight: 400;
+}
+#addR #basics #img label h3 {
+  font-family: SSB;
+  font-size: 15px;
+  color: rgba(82, 107, 79, 1);
+  padding: 14px 24px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+}
+#addR #basics #img label h5 {
+  font-family: SR;
+  font-size: 12px;
+  color: rgba(110, 114, 104, 1);
+  font-weight: 400;
+}
+#addR #basics #details {
+  gap: 20px;
+}
+#addR #basics #details #detDiv {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 /* 
