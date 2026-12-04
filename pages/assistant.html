@@ -11,14 +11,73 @@
       <a href="../index.html"><h1>foodie.</h1></a>
       <nav>
         <a href="../index.html"> Home </a><a href="explore.html"> Explore </a
-        ><a href="assistant.html"> AI Asistent </a>
+        ><a href="assistant.html" id="hActive"> AI Asistent </a>
       </nav>
       <div>
         <button><a href="logIn.html">Log In</a></button>
         <button><a href="addR.html">Share A Recipe</a></button>
       </div>
     </header>
-    <main></main>
+    <main id="assist">
+      <div id="today">
+        <img src="../images/starish.png" alt="" />
+        <h3>YOUR EVERYDAY KITCHEN COMPANION</h3>
+        <h2>What can we cook today?</h2>
+        <h4>
+          A few ingredients. A little inspiration. Let’s turn what you have into
+          something delicious.
+        </h4>
+      </div>
+      <div id="info">
+        <div id="txtArea">
+          <label for="">What’s in your kitchen?</label>
+          <textarea
+            name=""
+            id=""
+            placeholder="e.g. pasta, ricotta, spinach, lemon, peas"
+          ></textarea>
+        </div>
+        <p>Separate ingredients with commas. Pantry staples are welcome.</p>
+        <div id="dets">
+          <div>
+            <p>Dietary preference</p>
+            <select name="" id="">
+              <option value="">No preference</option>
+              <option value="veg">Vegan</option>
+              <option value="meat">Preferably Meat</option>
+            </select>
+          </div>
+          <div>
+            <p>Time on your hands</p>
+            <select name="" id="">
+              <option value="thrtOrLess">30 minutes or less</option>
+              <option value="mrThanThrt">More than 30 Minutes</option>
+              <option value="hrOrMr">1 Hour Or More</option>
+            </select>
+          </div>
+        </div>
+        <button>Generate Recipe</button>
+      </div>
+      <div id="start">
+        <p>NEED A STARTING POINT?</p>
+        <div>
+          <button>Eggs, tomatoes, spinach</button
+          ><button>Chickpeas, lemon, feta</button
+          ><button>Pasta, ricotta, peas</button>
+        </div>
+      </div>
+      <div id="waste">
+        <h2>Less food waste. More good food.</h2>
+        <p>
+          Start with what’s already in your fridge. Your assistant suggests a
+          recipe that fits your ingredients and the way you like to eat.
+        </p>
+      </div>
+      <p>
+        AI offers inspiration, not dietary advice. Check ingredients for
+        allergies and cook food safely.
+      </p>
+    </main>
     <footer>
       <div>
         <div id="name">
