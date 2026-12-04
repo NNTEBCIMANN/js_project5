@@ -1181,9 +1181,7 @@ header button:last-child a {
   color: rgba(110, 114, 104, 1);
   font-size: 15px;
 }
-
 #addR #basics #img {
-  width: 100%;
   padding: 32px 24px;
   background-color: #fff;
   border: 1px solid rgba(220, 223, 213, 1);
@@ -1237,12 +1235,182 @@ header button:last-child a {
 }
 #addR #basics #details {
   gap: 20px;
+  flex-wrap: wrap;
 }
 #addR #basics #details #detDiv {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 306px;
+}
+#addR #basics #details #detDiv:last-child {
+  margin-top: 4px;
+}
+#addR #basics #details #detDiv > label,
+#addR #basics #details #detDiv p {
+  font-family: SM;
+  font-size: 14px;
+  color: rgba(37, 40, 32, 1);
+}
+#addR #basics #details #detDiv input::placeholder,
+#addR #basics #details #detDiv select {
+  font-family: SR;
+  font-size: 15px;
+  color: rgba(110, 114, 104, 1);
+}
+#addR #basics #details #detDiv input {
+  height: 22px;
+}
+#addR #basics #details #detDiv input,
+#addR #basics #details #detDiv select {
+  padding: 15px 16px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+}
+#addR #ingr {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#addR #ingr h2 {
+  font-family: Lora;
+  font-size: 30px;
+  font-weight: 400;
+  color: rgba(37, 40, 32, 1);
+}
+#addR #ingr h3 {
+  font-family: SR;
+  font-size: 15px;
+  color: rgba(110, 114, 104, 1);
+}
+#addR #ingr #ingredient {
+  display: flex;
+  gap: 12px;
+}
+#addR #ingr #ingredient input {
+  padding: 15px 16px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+#addR #ingr #ingredient input::placeholder {
+  font-family: SR;
+  font-size: 15px;
+  color: rgba(110, 114, 104, 1);
+}
+#addR #ingr #ingredient #amount {
+  width: 160px;
+}
+#addR #ingr #ingredient #ingrName {
+  flex: 1;
+}
+#addR #ingr #ingredient img {
+  width: fit-content;
+  height: fit-content;
+  align-self: center;
+}
+#addR #ingr button {
+  padding: 14px 24px;
+  background-color: #fff;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+  font-family: SSB;
+  font-size: 15px;
+  color: rgba(82, 107, 79, 1);
+  width: fit-content;
+}
+#addR #inst {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+#addR #inst h2 {
+  font-family: Lora;
+  font-size: 30px;
+  font-weight: 400;
+  color: rgba(37, 40, 32, 1);
+}
+#addR #inst h3 {
+  font-family: SR;
+  font-size: 15px;
+  color: rgba(110, 114, 104, 1);
+}
+#addR #inst #txtAreas {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
+#addR #inst label {
+  font-family: SSB;
+  font-size: 14px;
+  color: rgba(37, 40, 32, 1);
+}
+#addR #inst textarea {
+  resize: none;
+  width: 100%;
+  height: 120px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+  padding: 15px 16px;
+}
+#addR #inst textarea::placeholder {
+  font-family: SR;
+  font-size: 15px;
+  color: rgba(110, 114, 104, 1);
+}
+#addR #inst button {
+  padding: 14px 24px;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+  color: rgba(82, 107, 79, 1);
+  font-family: SSB;
+  font-size: 15px;
+  width: fit-content;
+  background-color: #fff;
+}
+#addR #sharing {
+  background-color: rgba(232, 235, 221, 1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 12px;
+}
+#addR #sharing h2 {
+  font-family: SSB;
+  font-size: 15px;
+  color: rgba(82, 107, 79, 1);
+}
+#addR #sharing p {
+  font-family: SR;
+  font-size: 14px;
+  color: rgba(82, 107, 79, 1);
+}
+#addR #btns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+#addR #btns button {
+  padding: 14px 24px;
+  font-family: SSB;
+  font-size: 15px;
+  color: rgba(82, 107, 79, 1);
+  background-color: #fff;
+  border: 1px solid rgba(220, 223, 213, 1);
+  border-radius: 10px;
+}
+#addR #btns button:last-child {
+  background-color: rgba(82, 107, 79, 1);
+  border-color: rgba(82, 107, 79, 1);
+  color: #fff;
+}
+
+/* 
+                              assistant.html
+*/
 
 /* 
                               F o o t e r 

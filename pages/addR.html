@@ -55,27 +55,98 @@
         </div>
         <div id="details" class="flex">
           <div id="detDiv">
-            <label for=""></label>
-            <select name="" id=""></select>
+            <p>Category *</p>
+            <select name="cat" id="cat">
+              <option value="choose">Choose a category</option>
+              <option value="dinner">Dinner</option>
+              <option value="supper">Supper</option>
+            </select>
           </div>
           <div id="detDiv">
-            <label for=""></label>
-            <input type="number" name="" id="" />
+            <label for="time">Cooking time (min) *</label>
+            <input type="number" name="time" id="time" placeholder="e.g. 25" />
           </div>
           <div id="detDiv">
-            <label for=""></label>
-            <select name="" id=""></select>
+            <p>Difficulty *</p>
+            <select name="diff" id="diff">
+              <option value="easy">Easy</option>
+              <option value="med">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
           </div>
-        </div>
-        <div>
-          <label for=""></label>
-          <input type="number" name="" id="" />
+          <div id="detDiv">
+            <label for="serv">Servings</label>
+            <input type="number" name="serv" id="serv" placeholder="e.g. 4" />
+          </div>
         </div>
       </form>
-      <form action=""></form>
-      <form action=""></form>
-      <div></div>
-      <div></div>
+      <form action="" id="ingr">
+        <h2>02 Ingredients</h2>
+        <h3>List everything you’ll need, one ingredient at a time.</h3>
+        <div id="ingredient">
+          <input type="number" name="amount" id="amount" placeholder="400 g" />
+          <input
+            type="text"
+            name="ingrName"
+            id="ingrName"
+            placeholder="Rigatoni pasta"
+          />
+          <img src="../images/x.png" alt="x" />
+        </div>
+        <div id="ingredient">
+          <input type="number" name="amount" id="amount" placeholder="Amount" />
+          <input
+            type="text"
+            name="ingrName"
+            id="ingrName"
+            placeholder="Ingredient name"
+          />
+          <img src="../images/x.png" alt="x" />
+        </div>
+        <div id="ingredient">
+          <input type="number" name="amount" id="amount" placeholder="Amount" />
+          <input
+            type="text"
+            name="ingrName"
+            id="ingrName"
+            placeholder="Ingredient name"
+          />
+          <img src="../images/x.png" alt="x" />
+        </div>
+        <button>+ Add ingredient</button>
+      </form>
+      <form action="" id="inst">
+        <h2>03 Instructions</h2>
+        <h3>Make it easy for someone to cook along.</h3>
+        <div id="txtAreas">
+          <label for="1Step">Step 1</label>
+          <textarea
+            name="1Step"
+            id="1Step"
+            placeholder="Start with the first step…"
+          ></textarea>
+        </div>
+        <div id="txtAreas">
+          <label for="2Step">Step 2</label>
+          <textarea
+            name="2Step"
+            id="2Step"
+            placeholder="What happens next?"
+          ></textarea>
+        </div>
+        <button>+ Add step</button>
+      </form>
+      <div id="sharing">
+        <h2>A recipe worth sharing</h2>
+        <p>
+          Share your own words and photos. If someone inspired your dish, give
+          them a little credit in the description.
+        </p>
+      </div>
+      <div id="btns">
+        <button>Save draft</button>
+        <button>Publish recipe</button>
+      </div>
     </main>
     <footer>
       <div>
