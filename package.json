@@ -1,0 +1,12 @@
+{
+  "name": "foodie-recipe-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Foodie recipe site with SQLite-backed authentication",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
