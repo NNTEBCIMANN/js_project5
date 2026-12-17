@@ -47,10 +47,10 @@
           ></textarea>
         </div>
         <div id="img">
-          <input type="file" name="rImg" id="rImg" />
+          <input type="file" name="rImg" id="rImg" accept="image/jpeg,image/png" required />
           <label for="rImg">
             <img src="../images/uploadImg.png" alt="" />
-            <h2>Give your recipe a cover photo</h2>
+            <h2>Give your recipe a cover photo *</h2>
             <h4>Drag a photo here, or browse your device</h4>
             <h3>Choose photo</h3>
             <h5>JPG or PNG · Up to 10 MB</h5>
@@ -72,6 +72,7 @@
           <div id="detDiv">
             <p>Difficulty *</p>
             <select name="diff" id="diff">
+              <option value="" selected>Choose difficulty</option>
               <option value="easy">Easy</option>
               <option value="med">Medium</option>
               <option value="hard">Hard</option>
@@ -117,6 +118,15 @@
           <img src="../images/x.png" alt="x" />
         </div>
         <button>+ Add ingredient</button>
+        <div id="recipeTipEntry">
+          <label for="recipeTipInput">A little tip (optional)</label>
+          <textarea
+            id="recipeTipInput"
+            name="tip"
+            maxlength="1000"
+            placeholder="Share a helpful cooking tip for this recipe."
+          ></textarea>
+        </div>
       </form>
       <form action="" id="inst">
         <h2>03 Instructions</h2>

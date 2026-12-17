@@ -3,3 +3,4 @@ database/*.sqlite-shm
 database/*.sqlite-wal
 uploads/
 .env
+.foodie-server.pid

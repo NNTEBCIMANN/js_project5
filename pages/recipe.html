@@ -24,7 +24,7 @@
     </header>
     <main id="recipe">
       <section id="links">
-        <a href="explore.html">Explore / </a><a href="#"> Vegetarian / </a
+        <a href="explore.html">Explore / </a><a href="explore.html"> Vegetarian / </a
         ><a href=""> Lemon ricotta pasta</a>
       </section>
       <section id="desc">
@@ -38,11 +38,11 @@
           <div>
             <img src="../images/Portrait photo.png" alt="" />
             <h3>Emma Wilson</h3>
-            <p>· 4.9 (48 reviews)</p>
+            <p aria-live="polite"></p>
           </div>
           <div>
             <button>♡ Save recipe</button>
-            <button>Share</button>
+            <button class="recipe-share-button">Share</button>
           </div>
         </div>
       </section>
@@ -101,9 +101,9 @@
             <input type="checkbox" name="Salt" id="Salt" />
             <label for="Salt">Salt, pepper & fresh basil</label>
           </div>
-          <div id="tip">
+          <div id="tip" hidden>
             <h3>A little tip</h3>
-            <p>Save a mug of pasta water. It’s the secret to a silky sauce.</p>
+            <p></p>
           </div>
         </div>
         <div id="cookOrder">
@@ -159,16 +159,6 @@
           placeholder="How did it turn out in your kitchen?"
         ></textarea>
         <button>Post Comment</button>
-        <div>
-          <img src="../images/Portrait photo.png" alt="" />
-          <div>
-            <h3>Emma Wilson · 2 days ago</h3>
-            <p>
-              I love adding extra lemon zest at the end. If your sauce feels
-              thick, another splash of pasta water works wonders!
-            </p>
-          </div>
-        </div>
       </form>
     </main>
     <footer>

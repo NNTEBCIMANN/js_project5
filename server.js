@@ -27,6 +27,14 @@ const scrypt = promisify(crypto.scrypt);
 fs.mkdirSync(databaseDirectory, { recursive: true });
 const database = new DatabaseSync(databasePath);
 database.exec(fs.readFileSync(schemaPath, "utf8"));
+const recipeColumns = database.prepare("PRAGMA table_info(Recipes)").all();
+if (!recipeColumns.some((column) => column.name === "tip")) {
+  database.exec("ALTER TABLE Recipes ADD COLUMN tip TEXT NOT NULL DEFAULT ''");
+}
+const userColumns = database.prepare("PRAGMA table_info(Users)").all();
+if (!userColumns.some((column) => column.name === "role")) {
+  database.exec("ALTER TABLE Users ADD COLUMN role TEXT NOT NULL DEFAULT 'user'");
+}
 database.exec("PRAGMA journal_mode = WAL;");
 
 const mimeTypes = {
@@ -92,13 +100,14 @@ const checkPassword = async (password, storedHash) => {
 
 const makeSessionCookie = (userId, remember, request) => {
   const maxAge = remember ? 60 * 60 * 24 * 30 : 60 * 60 * 12;
+  const persistence = remember ? `; Max-Age=${maxAge}` : "";
   const payload = Buffer.from(JSON.stringify({
     userId,
     expiresAt: Date.now() + maxAge * 1000,
   })).toString("base64url");
   const signature = crypto.createHmac("sha256", sessionSecret).update(payload).digest("base64url");
   const secure = request.socket.encrypted ? "; Secure" : "";
-  return `foodie_session=${payload}.${signature}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${maxAge}${secure}`;
+  return `foodie_session=${payload}.${signature}; HttpOnly; SameSite=Lax; Path=/${persistence}${secure}`;
 };
 
 const clearSessionCookie = (request) =>
@@ -129,7 +138,7 @@ const getSessionUser = (request) => {
   try {
     const session = JSON.parse(Buffer.from(payload, "base64url").toString("utf8"));
     if (!Number.isInteger(session.userId) || session.expiresAt <= Date.now()) return null;
-    return database.prepare("SELECT id, full_name, username, email FROM Users WHERE id = ?").get(session.userId) || null;
+    return database.prepare("SELECT id, full_name, username, email, role FROM Users WHERE id = ?").get(session.userId) || null;
   } catch {
     return null;
   }
@@ -222,7 +231,7 @@ const handleAuth = async (request, response, pathname) => {
     }
 
     const user = database.prepare(`
-      SELECT id, full_name, username, email, password_hash
+      SELECT id, full_name, username, email, password_hash, role
       FROM Users WHERE email = ? COLLATE NOCASE
     `).get(email);
     const valid = user && await checkPassword(password, user.password_hash);
